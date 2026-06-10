@@ -1,0 +1,392 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-gray-50);
+}
+
+/* ─── Hero Banner ─── */
+.heroBanner {
+  position: relative;
+  height: 340px;
+  overflow: hidden;
+  background: #0a1520;
+  margin: 1.5rem 1.5rem 0;
+  border-radius: var(--radius-xl);
+}
+
+.heroBannerOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(10,21,32,0.9) 0%, rgba(10,21,32,0.5) 100%),
+    url('/layanan-hero.jpg') center/cover no-repeat;
+}
+
+.heroBannerContent {
+  position: relative;
+  padding: 2.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 0.875rem;
+  border-radius: var(--radius-full);
+  width: fit-content;
+}
+
+.heroTitle {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.heroDesc {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+  max-width: 520px;
+}
+
+/* ─── Inap Section ─── */
+.section {
+  padding: 4rem 1.5rem;
+}
+
+.sectionInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.inapContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-gray-900);
+  letter-spacing: -0.5px;
+}
+
+.sectionDesc {
+  font-size: 0.95rem;
+  color: var(--color-gray-500);
+  line-height: 1.7;
+}
+
+.inapFeatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.875rem;
+}
+
+.inapFeature {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gray-200);
+}
+
+.inapFeatureIcon {
+  width: 36px;
+  height: 36px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.inapFeatureTitle {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: 0.125rem;
+}
+
+.inapFeatureDesc {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+}
+
+.inapPriceBar {
+  background: var(--theme-dark-deep);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.inapPriceLabel {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 0.25rem;
+}
+
+.inapPrice {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.inapPrice span {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.6);
+}
+
+.btnBooking {
+  padding: 0.7rem 1.5rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  transition: all 0.22s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btnBooking:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Image side */
+.inapImg {
+  position: relative;
+  height: 380px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.inapImgBg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.4)),
+    linear-gradient(135deg, var(--theme-dark-deep) 0%, var(--theme-dark) 100%);
+}
+
+.inapImgBg::after {
+  content: '🅿';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+  opacity: 0.15;
+}
+
+.inapImgBadge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.375rem 0.75rem;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* ─── Cuci Section ─── */
+.cuciSection {
+  background: var(--color-gray-100);
+  padding: 4rem 1.5rem;
+}
+
+.cuciInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cuciTitle {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-gray-900);
+  letter-spacing: -0.5px;
+  margin-bottom: 0.75rem;
+}
+
+.cuciDesc {
+  font-size: 0.95rem;
+  color: var(--color-gray-500);
+  line-height: 1.6;
+  max-width: 540px;
+  margin: 0 auto 2.5rem;
+}
+
+.cuciGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.cuciCard {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: 2rem 1.75rem;
+  text-align: left;
+  border: 1.5px solid var(--color-gray-200);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.22s ease;
+}
+
+.cuciCard:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+
+.cuciCardFeatured {
+  background: var(--theme-dark-deep);
+  border-color: var(--theme-dark-deep);
+}
+
+.cuciIcon {
+  width: 56px;
+  height: 56px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.cuciIconFeatured {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.cuciCardTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: 0.625rem;
+}
+
+.cuciCardFeatured .cuciCardTitle { color: #fff; }
+
+.cuciCardDesc {
+  font-size: 0.875rem;
+  color: var(--color-gray-500);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.cuciCardFeatured .cuciCardDesc { color: rgba(255,255,255,0.6); }
+
+.cuciCardFrom {
+  font-size: 0.75rem;
+  color: var(--color-gray-400);
+  margin-bottom: 0.125rem;
+}
+
+.cuciCardFeatured .cuciCardFrom { color: rgba(255,255,255,0.5); }
+
+.cuciCardPrice {
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.cuciCardFeatured .cuciCardPrice { color: var(--color-primary); }
+
+/* ─── CTA Banner ─── */
+.ctaBanner {
+  background: linear-gradient(135deg, var(--theme-dark-deep) 0%, var(--theme-dark) 100%);
+  padding: 3.5rem 1.5rem;
+  margin: 0;
+}
+
+.ctaBannerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.ctaTitle {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.ctaDesc {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.75rem;
+  background: var(--color-gray-900);
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all 0.22s;
+}
+
+.ctaBtn:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .cuciGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .heroBanner { margin: 0.75rem; height: 260px; }
+  .heroTitle { font-size: 1.5rem; }
+  .heroBannerContent { padding: 1.5rem; }
+  .sectionInner { grid-template-columns: 1fr; gap: 2rem; }
+  .inapImg { height: 220px; }
+  .cuciGrid { grid-template-columns: 1fr; }
+  .ctaBannerInner { flex-direction: column; text-align: center; }
+  .ctaDesc { max-width: 100%; }
+  .inapFeatures { grid-template-columns: 1fr; }
+  .section { padding: 2.5rem 1rem; }
+}

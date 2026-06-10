@@ -1,0 +1,331 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.pageTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-gray-900);
+}
+
+.pageSubtitle {
+  font-size: 0.875rem;
+  color: var(--color-gray-500);
+  margin-top: 0.25rem;
+}
+
+.btnPrimary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 0.875rem;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(26, 127, 110, 0.2);
+  transition: all 0.2s ease;
+}
+
+.btnPrimary:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Stats Cards */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.statCard {
+  background: var(--color-white);
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: 0 4px 12px rgba(26,43,60,0.03);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.22s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(26,43,60,0.06);
+  border-color: rgba(26, 127, 110, 0.3);
+}
+
+.statTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.statIcon {
+  font-size: 1.25rem;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--color-gray-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statArrow {
+  font-size: 1rem;
+  color: var(--color-gray-300);
+  transition: transform 0.2s;
+}
+
+.statCard:hover .statArrow {
+  transform: translateX(3px);
+  color: var(--color-primary);
+}
+
+.statLabel {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a2b3c;
+  margin-bottom: 0.25rem;
+}
+
+.statChange {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  font-weight: 600;
+}
+
+/* Dashboard Grid Layout */
+.dashboardGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Table Card */
+.tableCard {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: 0 4px 12px rgba(26,43,60,0.03);
+  overflow: hidden;
+}
+
+.cardHeader {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.cardTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1a2b3c;
+}
+
+.cardSubtitle {
+  font-size: 0.8125rem;
+  color: var(--color-gray-400);
+  margin-top: 0.125rem;
+}
+
+.viewAllBtn {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: transparent;
+  transition: color 0.2s;
+}
+
+.viewAllBtn:hover {
+  color: var(--color-primary-hover);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th {
+  padding: 0.875rem 1.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  color: var(--color-gray-400);
+  border-bottom: 1px solid var(--color-gray-200);
+  background: var(--color-gray-50);
+}
+
+.table td {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+  color: var(--color-gray-700);
+  border-bottom: 1px solid var(--color-gray-200);
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.bookingId {
+  font-weight: 600;
+  color: var(--color-gray-900);
+}
+
+.custName {
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+
+.durationCol {
+  font-size: 0.8125rem;
+  color: var(--color-gray-500);
+}
+
+/* Status Chips */
+.statusChip {
+  display: inline-flex;
+  padding: 0.2rem 0.5rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.statusConfirmed {
+  background: rgba(34, 197, 94, 0.1);
+  color: #16a34a;
+}
+
+.statusPending {
+  background: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+}
+
+.statusCompleted {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+}
+
+.totalCol {
+  font-family: monospace;
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+
+/* Right Info column */
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.actionCard {
+  background: var(--color-white);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: 0 4px 12px rgba(26,43,60,0.03);
+}
+
+.actionCardTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1a2b3c;
+  margin-bottom: 0.35rem;
+}
+
+.actionCardDesc {
+  font-size: 0.8125rem;
+  color: var(--color-gray-400);
+  margin-bottom: 1.25rem;
+}
+
+.actionList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.actionItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gray-200);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-gray-700);
+  transition: all 0.2s;
+}
+
+.actionItem:hover {
+  background: var(--color-gray-50);
+  border-color: rgba(26, 127, 110, 0.4);
+  color: #1a2b3c;
+}
+
+.actionItemArrow {
+  font-size: 1.1rem;
+  color: var(--color-gray-400);
+}
+
+.actionItem:hover .actionItemArrow {
+  color: var(--color-primary);
+  transform: translateX(2px);
+}
+
+/* Mobile responsive */
+@media (max-width: 1200px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .dashboardGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,245 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-gray-50);
+}
+
+.main {
+  flex: 1;
+}
+
+/* Hero Banner */
+.heroBanner {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  background: var(--theme-dark-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, rgba(0, 224, 255, 0.15) 0%, transparent 70%);
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.heroTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-white);
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.5px;
+}
+
+.heroSubtitle {
+  font-size: 1.1rem;
+  color: var(--color-gray-300);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Contact Section */
+.contactSection {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 4rem 1.5rem;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--theme-dark-deep);
+  margin-bottom: 0.5rem;
+}
+
+.sectionDesc {
+  font-size: 0.95rem;
+  color: var(--color-gray-600);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Card List */
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.infoCard {
+  display: flex;
+  gap: 1.25rem;
+  background: var(--color-white);
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  transition: all 0.25s ease;
+}
+
+.infoCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(26, 43, 60, 0.06);
+  border-color: rgba(0, 224, 255, 0.4);
+}
+
+.infoIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(0, 224, 255, 0.08);
+  color: #00c8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-gray-400);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.cardValue {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--theme-dark-deep);
+  margin-bottom: 0.125rem;
+}
+
+.cardSub {
+  font-size: 0.8rem;
+  color: var(--color-gray-500);
+}
+
+/* CTA Box */
+.ctaBox {
+  background: linear-gradient(135deg, var(--theme-dark-deep) 0%, var(--theme-dark) 100%);
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  color: var(--color-white);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(17, 24, 39, 0.15);
+}
+
+.ctaBox::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(0, 224, 255, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.ctaTitle {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+.ctaDesc {
+  font-size: 0.875rem;
+  color: var(--color-gray-300);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #25d366;
+  color: var(--color-white);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2);
+}
+
+.waBtn:hover {
+  background: #20ba59;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+}
+
+/* Map Column */
+.mapCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.mapWrapper {
+  flex: 1;
+  min-height: 380px;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(26, 43, 60, 0.04);
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .mapWrapper {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .heroBanner {
+    height: 200px;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 0.95rem;
+  }
+
+  .contactSection {
+    padding: 2.5rem 1rem 5rem;
+  }
+}

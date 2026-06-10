@@ -1,0 +1,265 @@
+.card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Image Area */
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--color-gray-100);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+/* Status Badge */
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 9px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+}
+
+.badgeAvailable {
+  background-color: var(--color-available-bg);
+  color: var(--color-available);
+}
+
+.badgeBooked {
+  background-color: var(--color-booked-bg);
+  color: var(--color-booked);
+}
+
+.badgeLimited {
+  background-color: var(--color-limited-bg);
+  color: var(--color-limited);
+}
+
+.badgeFavorite {
+  background-color: var(--color-favorite-bg);
+  color: var(--color-favorite);
+}
+
+.badgeHybrid {
+  background-color: var(--color-hybrid-bg);
+  color: var(--color-hybrid);
+}
+
+/* Card Body */
+.body {
+  padding: 1rem 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.carName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+
+/* Meta row (year, transmisi, kursi) */
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--color-gray-500);
+}
+
+.metaItem svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* Mobile extra spec row */
+.specRow {
+  display: none;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--color-gray-100);
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+.specItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  color: var(--color-gray-600);
+  font-weight: 500;
+}
+
+.specItem svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-gray-400);
+}
+
+/* Price + CTA Row */
+.footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+  gap: 0.5rem;
+}
+
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.priceLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-gray-400);
+  text-transform: uppercase;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-gray-900);
+  letter-spacing: -0.5px;
+}
+
+.pricePer {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--color-gray-500);
+}
+
+.btnSewa {
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transition: background-color 0.18s ease, transform 0.1s ease;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.btnSewa:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.btnSewa:active {
+  transform: scale(0.97);
+}
+
+.btnFull {
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  background-color: var(--color-gray-300);
+  color: var(--color-gray-500);
+  cursor: not-allowed;
+  flex-shrink: 0;
+}
+
+/* Mobile full-width CTA */
+.btnSewaMobile {
+  display: none;
+  width: 100%;
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transition: background-color 0.18s ease;
+  margin-top: 0.25rem;
+}
+
+.btnSewaMobile:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.btnFullMobile {
+  display: none;
+  width: 100%;
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: var(--color-gray-200);
+  color: var(--color-gray-400);
+  cursor: not-allowed;
+  margin-top: 0.25rem;
+}
+
+/* Mobile Layout Changes */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .btnSewa,
+  .btnFull {
+    display: none;
+  }
+
+  .specRow {
+    display: flex;
+  }
+
+  .btnSewaMobile,
+  .btnFullMobile {
+    display: block;
+  }
+
+  .carName {
+    font-size: 1rem;
+  }
+
+  .price {
+    font-size: 1.15rem;
+    color: var(--color-primary);
+  }
+}
