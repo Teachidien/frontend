@@ -29,7 +29,7 @@ export default function AdminDashboardPage() {
       <div className={styles.pageHeader}>
         <div>
           <h1 className={styles.pageTitle}>Dashboard Admin</h1>
-          <p className={styles.pageSubtitle}>Selamat datang kembali, Admin Utama. Berikut ringkasan operasional Rental Mantap hari ini.</p>
+          <p className={styles.pageSubtitle}>Selamat datang kembali, Admin Utama. Berikut ringkasan operasional Bos Auto Rental hari ini.</p>
         </div>
         <Link href="/admin/input-booking" className={styles.btnPrimary} id="admin-dashboard-input">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" width="16" height="16">

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import styles from "./admin.module.css";
 
@@ -60,7 +61,16 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       {/* Sidebar */}
       <aside className={styles.sidebar}>
         <div className={styles.sidebarTop}>
-          <Link href="/" className={styles.sidebarLogo}>Rental Mantap</Link>
+          <Link href="/" className={styles.sidebarLogo}>
+            <Image
+              src="/BosAutoRent.png"
+              alt="BosAutoRent Logo"
+              width={140}
+              height={38}
+              className={styles.sidebarLogoImg}
+              priority
+            />
+          </Link>
           <p className={styles.sidebarSub}>Admin Dashboard</p>
         </div>
 

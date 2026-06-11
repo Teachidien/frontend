@@ -25,7 +25,7 @@ export default function Home() {
               <Link href="/katalog-mobil" className={styles.btnPrimary}>
                 Jelajahi Katalog Mobil
               </Link>
-              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" className={styles.btnSecondary}>
+              <a href="https://wa.me/6281111103123" target="_blank" rel="noopener noreferrer" className={styles.btnSecondary}>
                 Hubungi via WhatsApp
               </a>
             </div>

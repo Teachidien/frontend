@@ -39,7 +39,7 @@ export default function Footer() {
       </div>
 
       <div className={styles.bottom}>
-        © 2026 Rental Mantap. Semua hak dilindungi.
+        © 2026 Bos Auto Rental. Semua hak dilindungi.
       </div>
     </footer>
   );

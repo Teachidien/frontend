@@ -5,7 +5,7 @@ import BottomNav from "@/components/BottomNav/BottomNav";
 import styles from "./page.module.css";
 
 export const metadata = {
-  title: "Layanan Lain – Rental Mantap",
+  title: "Layanan Lain – Bos Auto Rental",
   description: "Layanan eksklusif perawatan dan keamanan kendaraan: inap mobil, pencucian, full detailing, dan lainnya.",
 };
 
@@ -172,7 +172,7 @@ export default function LayananLainPage() {
               </p>
             </div>
             <a
-              href="https://wa.me/6281234567890"
+              href="https://wa.me/6281111103123"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.ctaBtn}

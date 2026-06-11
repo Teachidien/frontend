@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./page.module.css";
 
 export default function RegisterPage() {
@@ -13,7 +14,16 @@ export default function RegisterPage() {
     <div className={styles.page}>
       {/* Navbar */}
       <header className={styles.navbar}>
-        <Link href="/" className={styles.logo}>Rental Mantap</Link>
+        <Link href="/" className={styles.logo}>
+          <Image
+            src="/BosAutoRent.png"
+            alt="BosAutoRent Logo"
+            width={130}
+            height={36}
+            className={styles.logoImage}
+            priority
+          />
+        </Link>
         <nav className={styles.navLinks}>
           <a href="#">Cars</a>
           <a href="#">Locations</a>
@@ -31,7 +41,7 @@ export default function RegisterPage() {
         <div className={styles.heroPanel}>
           <h1 className={styles.heroTitle}>
             Mulai Perjalanan Anda<br />Bersama{" "}
-            <span className={styles.heroHighlight}>Rental Mantap</span>
+            <span className={styles.heroHighlight}>Bos Auto Rental</span>
           </h1>
           <p className={styles.heroDesc}>
             Bergabunglah dengan ribuan pelanggan yang mempercayai kami untuk kebutuhan mobilitas mereka. Proses pendaftaran cepat, aman, dan tanpa biaya tersembunyi.
@@ -182,8 +192,8 @@ export default function RegisterPage() {
       <footer className={styles.footer}>
         <div className={styles.footerInner}>
           <div>
-            <p className={styles.footerLogo}>Rental Mantap</p>
-            <p className={styles.footerTagline}>© 2024 Rental Mantap. All rights reserved.</p>
+            <p className={styles.footerLogo}>Bos Auto Rental</p>
+            <p className={styles.footerTagline}>© 2024 Bos Auto Rental. All rights reserved.</p>
           </div>
           <div className={styles.footerLinks}>
             <a href="#">Privacy Policy</a>

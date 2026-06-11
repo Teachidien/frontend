@@ -22,12 +22,14 @@
 }
 
 .sidebarLogo {
-  font-size: 1.1rem;
-  font-weight: 800;
-  color: #00e0ff;
-  letter-spacing: -0.3px;
   display: block;
-  margin-bottom: 0.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.sidebarLogoImg {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
 }
 
 .sidebarSub {

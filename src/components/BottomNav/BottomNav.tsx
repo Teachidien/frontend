@@ -41,7 +41,7 @@ export default function BottomNav({ active }: BottomNavProps) {
 
         {/* WhatsApp */}
         <a
-          href="https://wa.me/6281234567890"
+          href="https://wa.me/6281111103123"
           target="_blank"
           rel="noopener noreferrer"
           className={`${styles.navItem} ${active === "whatsapp" ? styles.navItemActive : ""}`}

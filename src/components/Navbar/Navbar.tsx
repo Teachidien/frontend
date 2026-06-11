@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./Navbar.module.css";
 
 interface NavbarProps {
@@ -13,7 +14,14 @@ export default function Navbar({ activeLink }: NavbarProps) {
       <div className={styles.navInner}>
         {/* Logo */}
         <Link href="/" className={styles.logo}>
-          Rental Mantap
+          <Image
+            src="/BosAutoRent.png"
+            alt="BosAutoRent Logo"
+            width={500}
+            height={300}
+            className={styles.logoImage}
+            priority
+          />
         </Link>
 
         {/* Desktop Navigation Links */}

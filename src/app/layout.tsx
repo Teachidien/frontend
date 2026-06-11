@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Rental Mantap - Sewa Kendaraan Terpercaya",
+  title: "Bos Auto Rental - Sewa Kendaraan Terpercaya",
   description: "Temukan kendaraan terbaik untuk perjalanan Anda. Kami menyediakan berbagai pilihan mobil dan motor terawat dengan harga kompetitif.",
 };
 

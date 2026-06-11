@@ -41,7 +41,7 @@ export default function KontakPage() {
                   </div>
                   <div>
                     <h3 className={styles.cardTitle}>Telepon / WhatsApp</h3>
-                    <p className={styles.cardValue}>+62 812-3456-7890</p>
+                    <p className={styles.cardValue}>+62 811-1110-3123</p>
                     <p className={styles.cardSub}>Respons cepat 24 jam</p>
                   </div>
                 </div>
@@ -55,9 +55,9 @@ export default function KontakPage() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className={styles.cardTitle}>Email</h3>
-                    <p className={styles.cardValue}>info@rentalmantap.com</p>
-                    <p className={styles.cardSub}>Kami balas dalam 24 jam</p>
+                     <h3 className={styles.cardTitle}>Email</h3>
+                     <p className={styles.cardValue}>bosotorental@gmail.com</p>
+                     <p className={styles.cardSub}>Kami balas dalam 24 jam</p>
                   </div>
                 </div>
 
@@ -86,8 +86,8 @@ export default function KontakPage() {
                   </div>
                   <div>
                     <h3 className={styles.cardTitle}>Lokasi Kantor</h3>
-                    <p className={styles.cardValue}>Jl. Khatib Sulaiman No. 123, Padang</p>
-                    <p className={styles.cardSub}>Sumatera Barat, Indonesia</p>
+                    <p className={styles.cardValue}>NATAGI (CV. BOS OTO RENTAL)</p>
+                    <p className={styles.cardSub}>Katapiang, Kec. Batang Anai, Kab. Padang Pariaman, Sumatera Barat 25586</p>
                   </div>
                 </div>
               </div>
@@ -99,7 +99,7 @@ export default function KontakPage() {
                   Silakan chat WhatsApp kami langsung untuk memeriksa ketersediaan kendaraan hari ini.
                 </p>
                 <a
-                  href="https://wa.me/6281234567890?text=Halo%20Rental%20Mantap,%20saya%20ingin%20tanya%20sewa%20kendaraan..."
+                  href="https://wa.me/6281111103123?text=Halo%20Bos%20Auto%20Rental,%20saya%20ingin%20tanya%20sewa%20kendaraan..."
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.waBtn}
@@ -121,8 +121,8 @@ export default function KontakPage() {
               
               <div className={styles.mapWrapper}>
                 <iframe
-                  title="Lokasi Kantor Rental Mantap"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3102434685324!2d100.35850937476839!3d-0.9143743353380295!2m3!1f0!2f0!3f0!2m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd4b8cf6b4845ad%3A0x8e833446bc6b0a02!2sJl.%20Khatib%20Sulaiman%2C%20Padang%20Barat%2C%20Kota%20Padang%2C%20Sumatera%20Barat!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                  title="Lokasi Kantor Bos Auto Rental"
+                  src="https://maps.google.com/maps?q=NATAGI%20(CV.%20BOS%20OTO%20RENTAL),%20Katapiang,%20Batang%20Anai&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

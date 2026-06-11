@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./page.module.css";
 
 export default function LoginPage() {
@@ -12,7 +13,16 @@ export default function LoginPage() {
     <div className={styles.page}>
       {/* Top Bar */}
       <header className={styles.topBar}>
-        <Link href="/" className={styles.logo}>Rental Mantap</Link>
+        <Link href="/" className={styles.logo}>
+          <Image
+            src="/BosAutoRent.png"
+            alt="BosAutoRent Logo"
+            width={130}
+            height={36}
+            className={styles.logoImage}
+            priority
+          />
+        </Link>
         <a href="#" className={styles.support}>Support</a>
       </header>
 
@@ -149,7 +159,7 @@ export default function LoginPage() {
       </main>
 
       <footer className={styles.footer}>
-        © 2024 Rental Mantap. All rights reserved.
+        © 2024 Bos Auto Rental. All rights reserved.
       </footer>
     </div>
   );

@@ -17,11 +17,16 @@
 }
 
 .logo {
-  font-size: 1.1rem;
-  font-weight: 800;
-  color: var(--color-gray-900);
-  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
   flex-shrink: 0;
+  height: 100%;
+}
+
+.logoImage {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
 }
 
 .navLinks {
